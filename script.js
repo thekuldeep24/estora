@@ -528,7 +528,7 @@
   }
 
   function setupScrollSpy() {
-    const sections = ["home", "properties", "about", "contact"]
+    const sections = ["home", "properties", "about", "team", "contact"]
       .map((id) => document.getElementById(id))
       .filter(Boolean);
 
@@ -766,6 +766,10 @@
     setupScrollSpy();
     observeRevealElements(document.querySelectorAll(".reveal"));
     window.addEventListener("scroll", updateHeaderOnScroll, { passive: true });
+    // Failsafe: if anything is still hidden after 2.5s, show it
+    window.setTimeout(() => {
+      document.querySelectorAll(".reveal").forEach((el) => el.classList.add("is-visible"));
+    }, 2500);
   }
 
   if (document.readyState === "loading") {
