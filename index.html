@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ESTORA — Architectural Luxury Real Estate</title>
+  <meta name="description" content="ESTORA curates architectural luxury villas, sky apartments, and modern homes defined by light, proportion, and quiet permanence." />
+
+  <!-- Preconnect & Refined Editorial + UI Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Subtle Ambient Light Canvas -->
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+
+  <!-- 1. NAVBAR -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar glass-nav" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="ESTORA Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-wordmark">ESTORA</span>
+      </a>
+
+      <ul class="nav-links" role="list">
+        <li><a href="#home" class="nav-link is-active" data-nav="home">Home</a></li>
+        <li><a href="#properties" class="nav-link" data-nav="properties">Properties</a></li>
+        <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+        <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn-nav-glass">Private Inquiry</a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Mobile Liquid Glass Drawer -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <div class="mobile-menu-panel glass-surface-strong">
+      <div class="mobile-menu-header">
+        <span class="brand-wordmark">ESTORA</span>
+        <button type="button" class="mobile-menu-close" id="mobile-menu-close" aria-label="Close navigation menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-nav-links" aria-label="Mobile Navigation">
+        <a href="#home" class="mobile-nav-link">Home</a>
+        <a href="#properties" class="mobile-nav-link">Properties</a>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#experience" class="mobile-nav-link">Collections</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <div class="mobile-menu-footer">
+        <p class="mobile-menu-meta">New York &middot; London &middot; Montecito &middot; Lake Como</p>
+        <a href="#contact" class="btn-primary mobile-menu-cta">Schedule Private Viewing</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-media">
+        <img
+          src="assets/hero-villa.jpg"
+          alt="Minimalist limestone luxury coastal villa with tranquil infinity pool at golden hour"
+          class="hero-image"
+          id="hero-image"
+        />
+        <div class="hero-scrim" aria-hidden="true"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy reveal">
+          <span class="hero-eyebrow glass-pill">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Architectural Real Estate Advisory
+          </span>
+          <h1 class="hero-heading" id="hero-heading">
+            Find a Place That<br />Feels Like Home.
+          </h1>
+          <p class="hero-description">
+            An editorial portfolio of sunlit coastal villas, serene penthouses, and timeless modern residences curated for unhurried living.
+          </p>
+        </div>
+
+        <!-- Liquid Glass Search Panel -->
+        <form class="search-panel glass-dock reveal" id="hero-search-form" aria-label="Search luxury properties">
+          <div class="search-fields">
+            <div class="search-field">
+              <label for="search-location" class="search-label">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                Location
+              </label>
+              <div class="select-wrap">
+                <select id="search-location" name="location" class="search-select">
+                  <option value="all">All Destinations</option>
+                  <option value="Montecito">Montecito, California</option>
+                  <option value="New York">Tribeca, New York</option>
+                  <option value="Lake Como">Lake Como, Italy</option>
+                  <option value="Beverly Hills">Beverly Hills, California</option>
+                  <option value="London">Chelsea, London</option>
+                  <option value="Big Sur">Big Sur, California</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="search-divider" aria-hidden="true"></div>
+
+            <div class="search-field">
+              <label for="search-type" class="search-label">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 9.5 12 3l9 6.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9.5Z"></path>
+                  <path d="M9 21V12h6v9"></path>
+                </svg>
+                Property Type
+              </label>
+              <div class="select-wrap">
+                <select id="search-type" name="type" class="search-select">
+                  <option value="all">All Residences</option>
+                  <option value="villa">Luxury Villa</option>
+                  <option value="apartment">Sky Apartment</option>
+                  <option value="modern">Modern Home</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true"></span>
+              </div>
+            </div>
+
+            <div class="search-divider" aria-hidden="true"></div>
+
+            <div class="search-field">
+              <label for="search-budget" class="search-label">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"></circle>
+                  <path d="M14.5 9.5c0-1.1-1.1-2-2.5-2s-2.5.9-2.5 2 1.1 2 2.5 2 2.5.9 2.5 2-1.1 2-2.5 2-2.5-.9-2.5-2"></path>
+                  <line x1="12" y1="6.5" x2="12" y2="17.5"></line>
+                </svg>
+                Budget
+              </label>
+              <div class="select-wrap">
+                <select id="search-budget" name="budget" class="search-select">
+                  <option value="all">Any Price</option>
+                  <option value="under-6">Under $6M</option>
+                  <option value="6-10">$6M &ndash; $10M</option>
+                  <option value="over-10">$10M+</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true"></span>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary search-submit">
+            <span>Explore Properties</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3. FEATURED PROPERTIES -->
+    <section class="section properties-section" id="properties" aria-labelledby="properties-heading">
+      <div class="container">
+        <div class="section-header properties-header reveal">
+          <div class="section-title-group">
+            <span class="section-eyebrow">Curated Portfolio</span>
+            <h2 class="section-heading" id="properties-heading">Featured Residences</h2>
+          </div>
+
+          <!-- Liquid Glass Category Filter Bar -->
+          <div class="filter-controls" role="group" aria-label="Filter properties by type">
+            <div class="filter-pills glass-surface">
+              <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All</button>
+              <button type="button" class="filter-pill" data-filter="villa" aria-pressed="false">Villas</button>
+              <button type="button" class="filter-pill" data-filter="apartment" aria-pressed="false">Apartments</button>
+              <button type="button" class="filter-pill" data-filter="modern" aria-pressed="false">Modern Homes</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Active Filter Status Bar (Hidden until filtered) -->
+        <div class="active-filters-bar" id="active-filters-bar" hidden>
+          <p class="active-filters-text" id="active-filters-text"></p>
+          <button type="button" class="btn-text-reset" id="reset-filters-btn">Reset filters</button>
+        </div>
+
+        <!-- Property Grid -->
+        <div class="properties-grid" id="properties-grid" aria-live="polite">
+          <!-- Populated cleanly by script.js with fallback markup if needed -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state glass-surface" id="properties-empty" hidden>
+          <p class="empty-state-title">No residences match your current selection.</p>
+          <p class="empty-state-subtitle">Adjust your location, residence type, or budget to view our full private portfolio.</p>
+          <button type="button" class="btn-secondary" id="empty-reset-btn">View All Residences</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT SECTION -->
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-image-frame">
+              <img
+                src="assets/about-interior.jpg"
+                alt="Sculptural travertine staircase and sunlit Venetian plaster architectural hallway"
+                class="about-image"
+                loading="lazy"
+              />
+              <div class="about-floating-card glass-overlay">
+                <span class="floating-card-label">Architectural Standard</span>
+                <p class="floating-card-text">
+                  Every residence is selected for natural light, honest materiality, and enduring spatial harmony.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-content reveal">
+            <span class="section-eyebrow">Our Philosophy</span>
+            <h2 class="section-heading about-heading" id="about-heading">
+              Spaces Designed<br />for Living.
+            </h2>
+            <div class="about-copy">
+              <p>
+                ESTORA was founded on a quiet conviction: extraordinary architecture elevates the cadence of daily life. We represent a selective collection of homes where travertine, cedar, daylight, and horizon meet in effortless proportion.
+              </p>
+              <p>
+                Rather than volume, our advisors focus on permanence—guiding discerning buyers and sellers through discreet, unhurried acquisitions across the world’s most serene coastal and metropolitan sanctuaries.
+              </p>
+            </div>
+
+            <div class="about-metrics">
+              <div class="metric-item">
+                <span class="metric-value">$2.4B</span>
+                <span class="metric-label">Curated Portfolio</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">18</span>
+                <span class="metric-label">Global Enclaves</span>
+              </div>
+              <div class="metric-item">
+                <span class="metric-value">140+</span>
+                <span class="metric-label">Architectural Homes</span>
+              </div>
+            </div>
+
+            <div class="about-cta">
+              <a href="#contact" class="btn-secondary">Speak With an Advisor</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROPERTY EXPERIENCE -->
+    <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header experience-header reveal">
+          <div class="section-title-group">
+            <span class="section-eyebrow">Property Experience</span>
+            <h2 class="section-heading" id="experience-heading">Three Distinct Expressions of Home</h2>
+          </div>
+          <p class="section-lead">
+            From sunlit coastal estates to sky-level residences, discover architectural environments tailored to how you live.
+          </p>
+        </div>
+
+        <div class="experience-grid">
+          <!-- Luxury Villas -->
+          <article class="experience-card reveal" data-experience-filter="villa">
+            <div class="experience-media">
+              <img
+                src="assets/exp-villas.jpg"
+                alt="Serene private travertine luxury villa courtyard with glowing pool at twilight"
+                class="experience-image"
+                loading="lazy"
+              />
+            </div>
+            <div class="experience-overlay glass-overlay-dark">
+              <span class="experience-meta">01 &middot; Coastal &amp; Estate</span>
+              <h3 class="experience-title">Luxury Villas</h3>
+              <p class="experience-description">
+                Private limestone sanctuaries framed by infinity water, mature olive groves, and uninterrupted horizons.
+              </p>
+              <button type="button" class="experience-link" data-jump-filter="villa">
+                <span>Explore Villas</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Sky Apartments -->
+          <article class="experience-card reveal" data-experience-filter="apartment">
+            <div class="experience-media">
+              <img
+                src="assets/exp-apartments.jpg"
+                alt="Minimalist sky apartment terrace high above a peaceful city skyline at twilight"
+                class="experience-image"
+                loading="lazy"
+              />
+            </div>
+            <div class="experience-overlay glass-overlay-dark">
+              <span class="experience-meta">02 &middot; Metropolitan</span>
+              <h3 class="experience-title">Sky Apartments</h3>
+              <p class="experience-description">
+                Light-filled penthouses and gallery residences suspended above cultural capitals in quiet acoustic calm.
+              </p>
+              <button type="button" class="experience-link" data-jump-filter="apartment">
+                <span>Explore Apartments</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Modern Homes -->
+          <article class="experience-card reveal" data-experience-filter="modern">
+            <div class="experience-media">
+              <img
+                src="assets/exp-modern.jpg"
+                alt="Cantilevered modern glass and limestone pavilion home in landscaped gardens at dusk"
+                class="experience-image"
+                loading="lazy"
+              />
+            </div>
+            <div class="experience-overlay glass-overlay-dark">
+              <span class="experience-meta">03 &middot; Architectural</span>
+              <h3 class="experience-title">Modern Homes</h3>
+              <p class="experience-description">
+                Sculptural cantilevered pavilions uniting glass, raw stone, and tranquil courtyard landscapes.
+              </p>
+              <button type="button" class="experience-link" data-jump-filter="modern">
+                <span>Explore Modern Homes</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-wrapper glass-surface-warm reveal">
+          <div class="contact-cta">
+            <span class="section-eyebrow">Private Advisory</span>
+            <h2 class="section-heading contact-heading" id="contact-heading">
+              Begin a Quiet<br />Conversation.
+            </h2>
+            <p class="contact-description">
+              Whether seeking an off-market sanctuary or arranging a private architectural viewing, our senior advisors respond with discretion and clarity.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-detail-row">
+                <span class="detail-label">Advisory Desk</span>
+                <a href="mailto:private@estora.com" class="detail-value">private@estora.com</a>
+              </div>
+              <div class="contact-detail-row">
+                <span class="detail-label">Direct Line</span>
+                <a href="tel:+12125550194" class="detail-value">+1 (212) 555-0194</a>
+              </div>
+              <div class="contact-detail-row">
+                <span class="detail-label">Studios</span>
+                <span class="detail-value">New York &middot; London &middot; Montecito</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-form-panel glass-surface-strong">
+            <form class="contact-form" id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="contact-name" class="form-label">Full Name</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    name="name"
+                    class="form-input"
+                    placeholder="Elena Vance"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="contact-email" class="form-label">Email Address</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    name="email"
+                    class="form-input"
+                    placeholder="elena@studio.com"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-interest" class="form-label">Residence or Inquiry</label>
+                <div class="select-wrap form-select-wrap">
+                  <select id="contact-interest" name="interest" class="form-input form-select">
+                    <option value="Private Portfolio Consultation">Private Portfolio Consultation</option>
+                    <option value="Villa Solis — Montecito">Villa Solis &mdash; Montecito</option>
+                    <option value="The Aura Penthouse — New York">The Aura Penthouse &mdash; New York</option>
+                    <option value="Casa Serena — Lake Como">Casa Serena &mdash; Lake Como</option>
+                    <option value="Pavilion Nord — Beverly Hills">Pavilion Nord &mdash; Beverly Hills</option>
+                    <option value="The Atelier Residence — London">The Atelier Residence &mdash; London</option>
+                    <option value="Cliffside Haven — Big Sur">Cliffside Haven &mdash; Big Sur</option>
+                    <option value="Representing a Property">Representing a Property</option>
+                  </select>
+                  <span class="select-chevron" aria-hidden="true"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Message</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-input form-textarea"
+                  rows="4"
+                  placeholder="Share your preferred timing, destination, or architectural preferences..."
+                  required
+                ></textarea>
+              </div>
+
+              <div class="form-footer">
+                <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+                <button type="submit" class="btn-primary form-submit">
+                  <span>Request Private Viewing</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                    <polyline points="12 5 19 12 12 19"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. FOOTER -->
+  <footer class="site-footer" aria-label="Footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo footer-logo" aria-label="ESTORA Home">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-wordmark">ESTORA</span>
+          </a>
+          <p class="footer-tagline">
+            Architectural real estate advisory dedicated to quiet luxury, natural light, and timeless spaces.
+          </p>
+        </div>
+
+        <div class="footer-nav-columns">
+          <div class="footer-col">
+            <h3 class="footer-heading">Navigation</h3>
+            <ul class="footer-list" role="list">
+              <li><a href="#home" class="footer-link">Home</a></li>
+              <li><a href="#properties" class="footer-link">Properties</a></li>
+              <li><a href="#about" class="footer-link">About</a></li>
+              <li><a href="#contact" class="footer-link">Contact</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Collections</h3>
+            <ul class="footer-list" role="list">
+              <li><a href="#properties" class="footer-link" data-jump-filter="villa">Luxury Villas</a></li>
+              <li><a href="#properties" class="footer-link" data-jump-filter="apartment">Sky Apartments</a></li>
+              <li><a href="#properties" class="footer-link" data-jump-filter="modern">Modern Homes</a></li>
+              <li><a href="#experience" class="footer-link">The Experience</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3 class="footer-heading">Follow</h3>
+            <ul class="footer-list" role="list">
+              <li><a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="footer-link">Instagram</a></li>
+              <li><a href="https://pinterest.com" target="_blank" rel="noopener noreferrer" class="footer-link">Pinterest</a></li>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+              <li><a href="https://x.com" target="_blank" rel="noopener noreferrer" class="footer-link">X / Journal</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 ESTORA Real Estate Advisory. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#contact" class="footer-legal-link">Discretion Policy</a>
+          <span aria-hidden="true">&middot;</span>
+          <a href="#home" class="footer-legal-link">Back to Top</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Liquid Glass Residence Detail Modal -->
+  <div class="property-modal" id="property-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="property-modal-backdrop" id="modal-backdrop"></div>
+    <div class="property-modal-dialog glass-surface-strong" role="document">
+      <button type="button" class="modal-close glass-icon-btn" id="modal-close" aria-label="Close residence details">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+
+      <div class="modal-media">
+        <img src="" alt="" id="modal-image" class="modal-image" />
+        <span class="modal-badge glass-pill" id="modal-type"></span>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-header-row">
+          <div>
+            <p class="modal-location" id="modal-location"></p>
+            <h3 class="modal-title" id="modal-title"></h3>
+          </div>
+          <p class="modal-price" id="modal-price"></p>
+        </div>
+
+        <p class="modal-description" id="modal-description"></p>
+
+        <div class="modal-specs" id="modal-specs"></div>
+
+        <div class="modal-highlights" id="modal-highlights"></div>
+
+        <div class="modal-actions">
+          <button type="button" class="btn-primary modal-inquire-btn" id="modal-inquire-btn">
+            <span>Schedule Private Viewing</span>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Subtle Floating Toast Notification -->
+  <div class="toast glass-surface-strong" id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
